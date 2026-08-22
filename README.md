@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on Machine Learning, Model Training, Optimization.<br>Search methodologies, Research, Web Development.<br>Deep Learning, Model Visualization, Efficiency.<br>UI/UX Development.<br>Looking to collaborate on ML, DL Projects.
+Versatile Full-Stack Developer and AI Specialist with expertise in building scalable web platforms, automated workflows, and complex ML models. Award-winning problem solver with demonstrated experience leading cross-functional teams, integrating API frameworks (Stripe/Resend), and deploying autonomous IoT-vision systems. Adaptable fast-learner with international exchange experience and strong cross-cultural communication skills.
 
 
 ## 🌐 Socials:
