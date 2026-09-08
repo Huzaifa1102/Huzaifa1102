@@ -58,15 +58,15 @@ Versatile **Full-Stack Developer** and **AI Specialist** with proven expertise i
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">👔 Latif Libas Storefront</h3>
-      <p>Architectural luxury e-commerce platform built for Pioneer Program Drop 001. Features semantic HTML5, custom CSS custom properties, vanilla ES6 interactivity, and capped batch pre-order systems.</p>
+      <h3 align="center">🏛️ NovaCampus Alliance Academic ERP</h3>
+      <p>A distributed microservices-based Academic ERP featuring 6 backend services, Keycloak OIDC, PostgreSQL Row-Level Security, Kong Gateway, and a unified Angular 19 portal.</p>
       <p align="center">
-        <a href="https://github.com/Huzaifa1102/Latif-Libas-Storefront"><strong>View Repository »</strong></a>
+        <a href="https://github.com/Huzaifa1102/Novacampus-Alliance"><strong>View Repository »</strong></a>
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">👁️ Autonomous Vision & IoT Systems</h3>
-      <p>Deployed computer vision models integrated with hardware edge devices for automated real-time monitoring, feature extraction, and high-throughput data processing pipelines.</p>
+      <h3 align="center">👔 Latif Libas Storefront</h3>
+      <p>Architectural luxury e-commerce platform built for Pioneer Program Drop 001. Features semantic HTML5, custom CSS properties, vanilla ES6 interactivity, and pre-order systems.</p>
       <p align="center">
         <a href="https://github.com/Huzaifa1102"><strong>View Profile »</strong></a>
       </p>
