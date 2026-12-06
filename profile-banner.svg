@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Huzaifa Mudassar — AI and software engineering</title>
+  <desc id="desc">A dark navy banner with a cyan and violet animated signal motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111b32"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#42d6c5"><animate attributeName="stop-color" values="#42d6c5;#62a8ff;#b38cff;#42d6c5" dur="12s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#42d6c5;#62a8ff;#a78bfa" dur="12s" repeatCount="indefinite"/></stop></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9eb4d0" stroke-opacity=".07"/></pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="8" y="8" width="1184" height="344" rx="30" fill="url(#bg)" stroke="#34445f" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="340" rx="28" fill="url(#grid)"/>
+  <rect x="10" y="10" width="7" height="340" rx="3.5" fill="url(#accent)"/>
+  <g opacity=".85" fill="none" stroke="url(#accent)" filter="url(#glow)">
+    <path d="M800 110h55l24 24h47l24-24h110" stroke-width="3"/>
+    <path d="M835 180h70l24-24h60l24 24h78" stroke-width="2" opacity=".65"/>
+    <path d="M880 250h40l24-24h90l22 24h46" stroke-width="2" opacity=".45"/>
+    <circle cx="800" cy="110" r="5" fill="#42d6c5"><animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="110" r="5" fill="#a78bfa"><animate attributeName="r" values="5;8;5" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1091" cy="180" r="4" fill="#62a8ff"><animate attributeName="opacity" values=".35;1;.35" dur="2.7s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="70" y="89" fill="#91a4c2" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4">ARTIFICIAL INTELLIGENCE  /  SOFTWARE</text>
+  <text x="66" y="177" fill="#f1f5fb" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1">Huzaifa Mudassar</text>
+  <rect x="70" y="210" width="78" height="4" rx="2" fill="url(#accent)"/>
+  <text x="70" y="254" fill="#c5d0e0" font-family="Segoe UI, Arial, sans-serif" font-size="23">AI student at FAST NUCES Islamabad</text>
+  <text x="70" y="292" fill="#8fa3bf" font-family="Segoe UI, Arial, sans-serif" font-size="17">Building useful software, applied ML experiments, and collaborative systems.</text>
+</svg>
