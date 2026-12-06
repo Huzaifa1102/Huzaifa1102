@@ -64,16 +64,6 @@ I'm studying Artificial Intelligence at FAST NUCES Islamabad and build software 
 
 **Collaborative work:** [SkyGraph Flight Dispatch KRR](https://github.com/Abdul-Samad-17/SkyGraph-Flight-Dispatch-KRR) — knowledge-representation and reasoning project contributed to with the team.
 
-### Activity
-
-<div align="center">
-
-<a href="https://github.com/Huzaifa1102?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Huzaifa1102&bg_color=0b1220&color=c5d0e0&line=42d6c5&point=a78bfa&area=true&area_color=193b50&hide_border=true&custom_title=Recent%20Commit%20Activity" alt="Recent commit activity graph" width="96%"></a>
-
-<a href="https://github.com/Huzaifa1102?tab=overview"><strong>View contribution history →</strong></a>
-
-</div>
-
 ### Contribution trail
 
 <div align="center">
@@ -86,14 +76,9 @@ I'm studying Artificial Intelligence at FAST NUCES Islamabad and build software 
 
 </div>
 
-### GitHub snapshot
+### Current streak
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Huzaifa1102&show_icons=true&hide_border=true&bg_color=0b1220&title_color=42d6c5&text_color=c5d0e0&icon_color=a78bfa" alt="GitHub statistics" width="48%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaifa1102&layout=compact&hide_border=true&bg_color=0b1220&title_color=42d6c5&text_color=c5d0e0" alt="Most used languages" width="48%">
-
-<br><br>
 
 <img src="https://streak-stats.demolab.com?user=Huzaifa1102&hide_border=true&background=0B1220&ring=42D6C5&fire=A78BFA&currStreakLabel=C5D0E0&sideLabels=C5D0E0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8FA3BF" alt="GitHub contribution streak" width="76%">
 
