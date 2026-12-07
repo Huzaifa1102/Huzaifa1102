@@ -40,11 +40,11 @@ Bookkeeping prototype for document and voice-assisted ledger entry, with a human
 
 ### 🩺 Diabetes Health Predictor
 Machine-learning classifier using the CDC BRFSS 2015 dataset, with a reproducible model workflow.  
-[Open repository ↗](https://github.com/Huzaifa1102/Diabetes-Health-Predictor)
+[Open repository ↗](https://github.com/Huzaifa1102/diabetes-health-predictor)
 
 ### 🎮 Word Shooter
 C++ arcade game combining bubble-shooter gameplay with dictionary-based word checks.  
-[Open repository ↗](https://github.com/Huzaifa1102/GLUT-Bubble-Shooter-Game)
+[Open repository ↗](https://github.com/Huzaifa1102/glut-bubble-shooter-game)
 
 <blockquote><strong>Collaborative work</strong>　<a href="https://github.com/Abdul-Samad-17/SkyGraph-Flight-Dispatch-KRR">SkyGraph Flight Dispatch KRR</a> · Knowledge representation and reasoning built with collaborators.</blockquote>
 
