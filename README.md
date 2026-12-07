@@ -56,7 +56,6 @@ I study at **FAST-NUCES** in Islamabad and spent a semester at **CESI Ã‰cole dâ€
 <div align="center">
   <img src="https://img.shields.io/github/followers/Huzaifa1102?label=people%20following&style=flat-square&color=276C78&labelColor=172A32" alt="GitHub followers">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHuzaifa1102&query=%24.public_repos&label=public%20repositories&style=flat-square&color=276C78&labelColor=172A32" alt="Current public repository count">
-  <img src="https://img.shields.io/github/following/Huzaifa1102?label=following&style=flat-square&color=C87954&labelColor=382B2A" alt="GitHub accounts I follow">
 </div>
 
 <div align="center">
