@@ -24,8 +24,8 @@ jobs:
         with:
           github_user_name: Huzaifa1102
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23c87954&color_dots=%23eef1ec,%23dceae5,%23b5d9ce,%237ab9a5,%233b857c
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23f1a17e&color_dots=%23172026,%23242f36,%2339494c,%2358796d,%2383c8b5
 
       - name: Publish animation to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
