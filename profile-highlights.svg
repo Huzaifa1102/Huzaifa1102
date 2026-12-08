@@ -3,43 +3,43 @@
   <desc id="desc">Four clear cards show a 3.41 CGPA, an A grade in AI and Data Science at CESI Strasbourg, first place at Créathon 2026, and a 3.70 semester GPA with Dean's Honor List at FAST-NUCES.</desc>
   <defs>
     <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#18272b"/>
-      <stop offset="1" stop-color="#17212a"/>
+      <stop offset="0" stop-color="#151b25"/>
+      <stop offset="1" stop-color="#151b25"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="998" height="208" rx="24" fill="url(#wash)" stroke="#405257" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="208" rx="24" fill="url(#wash)" stroke="#343a4b" stroke-width="2"/>
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <g transform="translate(16 16)">
-      <rect width="232" height="178" rx="18" fill="#202f33"/>
-      <rect width="232" height="5" rx="3" fill="#83c8b5"/>
-      <text x="20" y="40" fill="#a8c7be" font-size="14" font-weight="700" letter-spacing="1.3">ACADEMIC RECORD</text>
-      <text x="20" y="98" fill="#f2f3ed" font-size="44" font-weight="750">3.41</text>
-      <text x="22" y="127" fill="#d1d9d4" font-size="17">CGPA / 4.00</text>
-      <text x="22" y="157" fill="#92a8a4" font-size="14">FAST-NUCES · BS AI</text>
+      <rect width="232" height="178" rx="18" fill="#202733"/>
+      <rect width="232" height="5" rx="3" fill="#63D1C3"/>
+      <text x="20" y="40" fill="#9AE7DC" font-size="14" font-weight="700" letter-spacing="1.3">ACADEMIC RECORD</text>
+      <text x="20" y="98" fill="#F5F3F7" font-size="44" font-weight="750">3.41</text>
+      <text x="22" y="127" fill="#E0DCE4" font-size="17">CGPA / 4.00</text>
+      <text x="22" y="157" fill="#ADB4C3" font-size="14">FAST-NUCES · BS AI</text>
     </g>
     <g transform="translate(262 16)">
-      <rect width="232" height="178" rx="18" fill="#252b37"/>
-      <rect width="232" height="5" rx="3" fill="#baa3e7"/>
-      <text x="20" y="40" fill="#c4b3e8" font-size="14" font-weight="700" letter-spacing="1.3">CESI · STRASBOURG</text>
-      <text x="20" y="98" fill="#f2f3ed" font-size="44" font-weight="750">Grade A</text>
-      <text x="22" y="127" fill="#d1d9d4" font-size="16">AI &amp; Data Science</text>
-      <text x="22" y="157" fill="#a2a8b6" font-size="14">Exchange semester</text>
+      <rect width="232" height="178" rx="18" fill="#27243a"/>
+      <rect width="232" height="5" rx="3" fill="#A88BFF"/>
+      <text x="20" y="40" fill="#C1AEFF" font-size="14" font-weight="700" letter-spacing="1.3">CESI · STRASBOURG</text>
+      <text x="20" y="98" fill="#F5F3F7" font-size="44" font-weight="750">Grade A</text>
+      <text x="22" y="127" fill="#E0DCE4" font-size="16">AI &amp; Data Science</text>
+      <text x="22" y="157" fill="#B3AEC6" font-size="14">Exchange semester</text>
     </g>
     <g transform="translate(508 16)">
-      <rect width="232" height="178" rx="18" fill="#332b2b"/>
-      <rect width="232" height="5" rx="3" fill="#f1a17e"/>
-      <text x="20" y="40" fill="#eab299" font-size="14" font-weight="700" letter-spacing="1.3">CRÉATHON · 2026</text>
-      <text x="20" y="98" fill="#fff1e8" font-size="42" font-weight="750">1st place</text>
-      <text x="22" y="127" fill="#ded2cc" font-size="16">Team achievement</text>
-      <text x="22" y="157" fill="#b7a39a" font-size="14">Strasbourg, France</text>
+      <rect width="232" height="178" rx="18" fill="#302530"/>
+      <rect width="232" height="5" rx="3" fill="#FF806B"/>
+      <text x="20" y="40" fill="#FFB09F" font-size="14" font-weight="700" letter-spacing="1.3">CRÉATHON · 2026</text>
+      <text x="20" y="98" fill="#FFF9F4" font-size="42" font-weight="750">1st place</text>
+      <text x="22" y="127" fill="#E8DDE3" font-size="16">Team achievement</text>
+      <text x="22" y="157" fill="#BDB0BD" font-size="14">Strasbourg, France</text>
     </g>
     <g transform="translate(754 16)">
-      <rect width="230" height="178" rx="18" fill="#202f33"/>
-      <rect width="230" height="5" rx="3" fill="#83c8b5"/>
-      <text x="20" y="40" fill="#a8c7be" font-size="14" font-weight="700" letter-spacing="1.3">FAST-NUCES · FALL 2025</text>
-      <text x="20" y="98" fill="#f2f3ed" font-size="44" font-weight="750">3.70</text>
-      <text x="22" y="127" fill="#d1d9d4" font-size="16">Semester GPA</text>
-      <text x="22" y="157" fill="#92a8a4" font-size="14">Dean’s Honor List</text>
+      <rect width="230" height="178" rx="18" fill="#202733"/>
+      <rect width="230" height="5" rx="3" fill="#63D1C3"/>
+      <text x="20" y="40" fill="#9AE7DC" font-size="14" font-weight="700" letter-spacing="1.3">FAST-NUCES · FALL 2025</text>
+      <text x="20" y="98" fill="#F5F3F7" font-size="44" font-weight="750">3.70</text>
+      <text x="22" y="127" fill="#E0DCE4" font-size="16">Semester GPA</text>
+      <text x="22" y="157" fill="#ADB4C3" font-size="14">Dean’s Honor List</text>
     </g>
   </g>
 </svg>
