@@ -20,7 +20,7 @@ I study at **FAST-NUCES** in Islamabad and spent an exchange semester in **AI & 
 ## Education & milestones
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-highlights.svg?v=20261208" alt="Academic highlights: 3.41 cumulative GPA at FAST-NUCES, grade A at CESI Strasbourg, first place with a team at Créathon 2026, and 3.70 semester GPA with Dean’s Honor List in Fall 2025" width="100%">
+  <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-highlights.svg?v=editorial-20261208" alt="Academic highlights: 3.41 cumulative GPA at FAST-NUCES, grade A at CESI Strasbourg, first place with a team at Créathon 2026, and 3.70 semester GPA with Dean’s Honor List in Fall 2025" width="100%">
 </div>
 
 <p align="center"><sub>Islamabad → Strasbourg → Islamabad</sub></p>
@@ -28,7 +28,7 @@ I study at **FAST-NUCES** in Islamabad and spent an exchange semester in **AI & 
 ## Areas I work across
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-skills.svg?v=20261208" alt="Technical areas and tools: machine learning and research; vision and edge systems; language and data; product engineering" width="100%">
+  <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-skills.svg?v=editorial-20261208" alt="Technical areas and tools: machine learning and research; vision and edge systems; language and data; product engineering" width="100%">
 </div>
 
 ## Selected work
@@ -51,9 +51,12 @@ I’ve worked as a **Web Development Intern at Latif Libas Engineering** and as 
 
 ## Activity
 
+<p align="center">
+  <img height="28" src="https://img.shields.io/github/followers/Huzaifa1102?label=FOLLOWERS&style=flat&labelColor=202733&color=63D1C3" alt="Current GitHub follower count">
+  <img height="28" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHuzaifa1102&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=flat&labelColor=202733&color=A88BFF" alt="Current public repository count">
+</p>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Huzaifa1102&show_icons=false&hide_rank=true&hide_border=true&theme=transparent&title_color=FF806B&text_color=F0F2F5&include_all_commits=true" alt="Dynamic GitHub activity summary for Huzaifa1102" width="72%">
-  <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg">
