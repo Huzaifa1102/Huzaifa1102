@@ -1,71 +1,66 @@
 <div align="center">
   <a href="https://huzaifa-portfolio-pi.vercel.app/">
-    <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-banner.svg?v=20261207" alt="Huzaifa Mudassar — curious ideas, thoughtful engineering" width="100%">
+    <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-banner.svg?v=20261208" alt="Huzaifa Mudassar — curious ideas, thoughtful engineering" width="100%">
   </a>
-  <p><strong>Huzaifa Mudassar</strong><br>Artificial Intelligence undergraduate · FAST-NUCES · Islamabad, Pakistan</p>
+
+  <p><strong>Huzaifa Mudassar</strong><br>
+  Artificial Intelligence undergraduate · FAST-NUCES · Islamabad, Pakistan</p>
+
   <p>
-    <a href="https://huzaifa-portfolio-pi.vercel.app/">Portfolio ↗</a>　·　<a href="https://linkedin.com/in/huzaifa-mudassar">LinkedIn</a>　·　<a href="mailto:huzaifa1mudassar@gmail.com">Email</a>　·　<a href="https://github.com/Huzaifa1102?tab=overview">GitHub activity</a>
+    <a href="https://huzaifa-portfolio-pi.vercel.app/">Portfolio</a>　·　
+    <a href="https://linkedin.com/in/huzaifa-mudassar">LinkedIn</a>　·　
+    <a href="mailto:huzaifa1mudassar@gmail.com">Email</a>
   </p>
 </div>
 
 ---
 
-### 01 / A little about me
+### A curious mind, a systems view
 
-I’m an AI undergraduate who likes understanding how things work—from Maxwell’s equations to microcontrollers—and then finding a clear, useful way to apply that understanding. I enjoy the full path: asking a good question, working through the data and model, and making the result usable.
+I like understanding how things work—from Maxwell’s equations to microcontrollers—and finding ways to put that understanding to use. The part I enjoy most is connecting the pieces: a clear question, careful reasoning, useful data, and a system someone can actually use.
 
-I study at **FAST-NUCES** in Islamabad and spent a semester at **CESI École d’Ingénieurs in Strasbourg**, where I studied AI and Data Science. Moving between those two places has shaped how I think about technology, teamwork, and the people systems are meant to serve.
+I’m studying **Artificial Intelligence at FAST-NUCES** in Islamabad. An exchange semester in **AI & Data Science at CESI École d’Ingénieurs in Strasbourg** widened my academic and cultural perspective. I’m happiest where disciplines meet and where building with other people makes the work better.
 
-### 02 / At a glance
+### A few mile markers
 
 <div align="center">
-  <img src="https://img.shields.io/badge/CGPA-3.41%2F4.00-276C78?style=flat-square&labelColor=172A32" alt="CGPA 3.41 out of 4.00">
-  <img src="https://img.shields.io/badge/CESI_exchange-Grade_A-276C78?style=flat-square&labelColor=172A32" alt="Grade A at CESI exchange">
-  <img src="https://img.shields.io/badge/Cr%C3%A9athon_2026-1st_place-C87954?style=flat-square&labelColor=382B2A" alt="First place, Créathon 2026">
-  <img src="https://img.shields.io/badge/FAST-3.70_SGPA%20%7C%20Dean%E2%80%99s_Honor_List-C87954?style=flat-square&labelColor=382B2A" alt="SGPA 3.70 and Dean’s Honor List, Fall 2025">
+  <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-highlights.svg?v=20261208" alt="Academic and personal milestones: CGPA 3.41 out of 4 at FAST-NUCES, Grade A in AI and Data Science at CESI Strasbourg, first place at Créathon 2026, and 3.70 semester GPA with Dean’s Honor List in Fall 2025" width="100%">
 </div>
 
-<p align="center"><strong>RAWALPINDI / ISLAMABAD</strong>　→　<strong>STRASBOURG</strong>　→　<strong>ISLAMABAD</strong><br><sub>Home · exchange semester · home again, with a wider view of what engineering can do.</sub></p>
+<p align="center"><sub>Islamabad → Strasbourg → Islamabad · the same curiosity, with a wider view.</sub></p>
 
-### 03 / What I’m drawn to
+### What shapes my work
 
-- **Applied AI:** careful experiments, honest evaluation, and models that solve a concrete problem.
-- **The whole system:** data pipelines, model behavior, interfaces, and deployment belong in the same conversation.
-- **Learning across disciplines:** physics, intelligent systems, embedded hardware, and product engineering often have more in common than they first appear to.
-- **Working with people:** I’ve led media and marketing at FAST Music Society, helped run NaSCon’s AI hackathon, and volunteered as an educator.
-
-### 04 / Where I’m growing
-
-| Chapter | What I’m learning |
+| I’m drawn to | What that means to me |
 |:--|:--|
-| **Web Development Intern · Latif Libas Engineering** | Building thoughtful frontend experiences and integrating a customer-query assistant into a live storefront. |
-| **Full-Stack Developer · Association Yvette Espoir Solidarité** | Delivering a complete digital platform with a small team in Strasbourg. |
-| **AI & Data Science exchange · CESI** | Seeing machine learning and engineering through a new academic and cultural lens. |
-| **FAST-NUCES · BS Artificial Intelligence** | Strengthening the foundations behind the systems I build. |
+| **Applied AI** | Thoughtful experiments, honest evaluation, and models grounded in real needs. |
+| **Complete systems** | Data, model behavior, interfaces, and deployment should make sense together. |
+| **Cross-disciplinary thinking** | Physics, intelligent systems, embedded hardware, and product engineering can inform one another. |
+| **People and teams** | I’ve led media and marketing at FAST Music Society, helped organize NaSCon’s AI hackathon, and volunteered as an educator. |
 
-### 05 / My working toolkit
+### Along the way
+
+My experience so far spans a **web development internship at Latif Libas Engineering**, a **full-stack team role with Association Yvette Espoir Solidarité** in Strasbourg, and an exchange semester at CESI. Each has taught me something different about building, communicating, and learning in a team. I’m continuing my AI degree at FAST-NUCES.
+
+### My toolkit
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-skills.svg?v=20261207" alt="Skills across machine learning and research, vision and edge AI, language and data, and product engineering" width="100%">
+  <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-skills.svg?v=20261208" alt="Tools and skills across machine learning and research, computer vision and edge AI, language and data, and product engineering" width="100%">
 </div>
 
-<sub>**Right now:** computer vision · applied machine learning · physics-informed learning · language-model applications · full-stack engineering</sub>
+<p align="center"><sub>Currently exploring computer vision · applied machine learning · physics-informed learning · language-model applications · full-stack engineering</sub></p>
 
-### 06 / A little GitHub context
+### A year in motion
 
-<div align="center">
-  <img src="https://img.shields.io/github/followers/Huzaifa1102?label=people%20following&style=flat-square&color=276C78&labelColor=172A32" alt="GitHub followers">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHuzaifa1102&query=%24.public_repos&label=public%20repositories&style=flat-square&color=276C78&labelColor=172A32" alt="Current public repository count">
-</div>
+<p align="center"><sub>A small animated view of the days I’ve shown up, learned, and contributed.</sub></p>
 
 <div align="center">
-  <p><strong>My year in motion</strong><br><sub>A small animated record of showing up, learning, and contributing.</sub></p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg">
-    <img alt="Animated GitHub contribution activity" src="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg" width="96%">
+    <img alt="Animated GitHub contribution activity in a warm coral and teal palette" src="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg" width="96%">
   </picture>
-  <br><a href="https://github.com/Huzaifa1102?tab=overview">Explore my contribution history ↗</a>
+  <br><a href="https://github.com/Huzaifa1102?tab=overview">See my GitHub activity</a>
 </div>
 
 ---
