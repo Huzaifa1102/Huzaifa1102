@@ -1,45 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
-  <title id="title">A few milestones in Huzaifa Mudassar's studies and work</title>
-  <desc id="desc">Four clear cards show a 3.41 CGPA, an A grade in AI and Data Science at CESI Strasbourg, first place at Créathon 2026, and a 3.70 semester GPA with Dean's Honor List at FAST-NUCES.</desc>
-  <defs>
-    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#151b25"/>
-      <stop offset="1" stop-color="#151b25"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="998" height="208" rx="24" fill="url(#wash)" stroke="#343a4b" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="188" viewBox="0 0 1200 188" role="img" aria-labelledby="title desc">
+  <title id="title">Academic and personal milestones</title>
+  <desc id="desc">Four typographic measures: a 3.41 cumulative GPA, grade A at CESI Strasbourg, first place at Créathon 2026, and 3.70 semester GPA with the Dean's Honor List.</desc>
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <g transform="translate(16 16)">
-      <rect width="232" height="178" rx="18" fill="#202733"/>
-      <rect width="232" height="5" rx="3" fill="#63D1C3"/>
-      <text x="20" y="40" fill="#9AE7DC" font-size="14" font-weight="700" letter-spacing="1.3">ACADEMIC RECORD</text>
-      <text x="20" y="98" fill="#F5F3F7" font-size="44" font-weight="750">3.41</text>
-      <text x="22" y="127" fill="#E0DCE4" font-size="17">CGPA / 4.00</text>
-      <text x="22" y="157" fill="#ADB4C3" font-size="14">FAST-NUCES · BS AI</text>
+    <text x="24" y="28" fill="#8b949e" font-size="15" font-weight="650" letter-spacing="2">A FEW MEASURES OF THE JOURNEY</text>
+    <path d="M24 47H1176" stroke="#30363d" stroke-width="1"/>
+    <g transform="translate(24 64)">
+      <text x="0" y="48" fill="#FF806B" font-size="48" font-weight="720">3.41</text>
+      <text x="0" y="77" fill="#f0f2f5" font-size="18" font-weight="650">CGPA / 4.00</text>
+      <text x="0" y="101" fill="#8b949e" font-size="15">FAST-NUCES · BS AI</text>
     </g>
-    <g transform="translate(262 16)">
-      <rect width="232" height="178" rx="18" fill="#27243a"/>
-      <rect width="232" height="5" rx="3" fill="#A88BFF"/>
-      <text x="20" y="40" fill="#C1AEFF" font-size="14" font-weight="700" letter-spacing="1.3">CESI · STRASBOURG</text>
-      <text x="20" y="98" fill="#F5F3F7" font-size="44" font-weight="750">Grade A</text>
-      <text x="22" y="127" fill="#E0DCE4" font-size="16">AI &amp; Data Science</text>
-      <text x="22" y="157" fill="#B3AEC6" font-size="14">Exchange semester</text>
+    <path d="M306 66V171" stroke="#30363d" stroke-width="1"/>
+    <g transform="translate(338 64)">
+      <text x="0" y="48" fill="#63D1C3" font-size="48" font-weight="720">A</text>
+      <text x="0" y="77" fill="#f0f2f5" font-size="18" font-weight="650">AI &amp; Data Science</text>
+      <text x="0" y="101" fill="#8b949e" font-size="15">CESI · Strasbourg</text>
     </g>
-    <g transform="translate(508 16)">
-      <rect width="232" height="178" rx="18" fill="#302530"/>
-      <rect width="232" height="5" rx="3" fill="#FF806B"/>
-      <text x="20" y="40" fill="#FFB09F" font-size="14" font-weight="700" letter-spacing="1.3">CRÉATHON · 2026</text>
-      <text x="20" y="98" fill="#FFF9F4" font-size="42" font-weight="750">1st place</text>
-      <text x="22" y="127" fill="#E8DDE3" font-size="16">Team achievement</text>
-      <text x="22" y="157" fill="#BDB0BD" font-size="14">Strasbourg, France</text>
+    <path d="M594 66V171" stroke="#30363d" stroke-width="1"/>
+    <g transform="translate(626 64)">
+      <text x="0" y="48" fill="#A88BFF" font-size="48" font-weight="720">1st</text>
+      <text x="0" y="77" fill="#f0f2f5" font-size="18" font-weight="650">Créathon · 2026</text>
+      <text x="0" y="101" fill="#8b949e" font-size="15">Team achievement</text>
     </g>
-    <g transform="translate(754 16)">
-      <rect width="230" height="178" rx="18" fill="#202733"/>
-      <rect width="230" height="5" rx="3" fill="#63D1C3"/>
-      <text x="20" y="40" fill="#9AE7DC" font-size="14" font-weight="700" letter-spacing="1.3">FAST-NUCES · FALL 2025</text>
-      <text x="20" y="98" fill="#F5F3F7" font-size="44" font-weight="750">3.70</text>
-      <text x="22" y="127" fill="#E0DCE4" font-size="16">Semester GPA</text>
-      <text x="22" y="157" fill="#ADB4C3" font-size="14">Dean’s Honor List</text>
+    <path d="M882 66V171" stroke="#30363d" stroke-width="1"/>
+    <g transform="translate(914 64)">
+      <text x="0" y="48" fill="#FF806B" font-size="48" font-weight="720">3.70</text>
+      <text x="0" y="77" fill="#f0f2f5" font-size="18" font-weight="650">Fall 2025 · SGPA</text>
+      <text x="0" y="101" fill="#8b949e" font-size="15">Dean’s Honor List</text>
     </g>
   </g>
 </svg>
