@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://huzaifa-portfolio-pi.vercel.app/">
-    <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-journey.svg" alt="Huzaifa Mudassar — ideas into useful AI" width="100%">
+    <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-journey-v2.svg" alt="Huzaifa Mudassar — ideas into useful AI" width="100%">
   </a>
 
   <p><strong>Artificial Intelligence undergraduate · FAST-NUCES</strong><br>
