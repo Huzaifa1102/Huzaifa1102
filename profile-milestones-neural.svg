@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="168" viewBox="0 0 760 168" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">A few proud moments</title>
+<desc id="desc">Cumulative GPA 3.41, CESI exchange grade A, first place at Créathon 2026, and Dean's Honor List with a 3.70 semester GPA.</desc>
+<defs><linearGradient id="acc" x1="20" y1="0" x2="740" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A78BFA"/><stop offset=".5" stop-color="#69D9FF"/><stop offset="1" stop-color="#C5F075"/></linearGradient></defs>
+<text x="8" y="24" fill="#9C9AB4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.3">A FEW PROUD MOMENTS</text>
+<path d="M8 43H752" stroke="#4B4D68" stroke-opacity=".75"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="8" y="99" fill="#C4A1FF" font-size="42" font-weight="760">3.41</text>
+  <text x="8" y="127" fill="#E7E7F0" font-size="16" font-weight="650">CGPA / 4.00</text>
+  <text x="8" y="150" fill="#9698AD" font-size="14">FAST-NUCES</text>
+  <path d="M188 60V150" stroke="url(#acc)" stroke-opacity=".36"/>
+  <text x="215" y="99" fill="#79D8FF" font-size="42" font-weight="760">A</text>
+  <text x="215" y="127" fill="#E7E7F0" font-size="16" font-weight="650">CESI Strasbourg</text>
+  <text x="215" y="150" fill="#9698AD" font-size="14">AI &amp; DATA SCIENCE</text>
+  <path d="M386 60V150" stroke="url(#acc)" stroke-opacity=".36"/>
+  <text x="412" y="99" fill="#AFA0FF" font-size="42" font-weight="760">1st</text>
+  <text x="412" y="127" fill="#E7E7F0" font-size="16" font-weight="650">Créathon · 2026</text>
+  <text x="412" y="150" fill="#9698AD" font-size="14">TEAM WIN</text>
+  <path d="M574 60V150" stroke="url(#acc)" stroke-opacity=".36"/>
+  <text x="601" y="99" fill="#C5F075" font-size="42" font-weight="760">3.70</text>
+  <text x="601" y="127" fill="#E7E7F0" font-size="16" font-weight="650">Dean’s Honor List</text>
+  <text x="601" y="150" fill="#9698AD" font-size="14">FALL 2025</text>
+</g></svg>
