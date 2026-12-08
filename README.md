@@ -52,17 +52,17 @@ I study at **FAST-NUCES** in Islamabad and spent an exchange semester in **AI & 
 
 A few examples of the questions and systems I enjoy working on. More projects and demos are collected in my <a href="https://huzaifa-portfolio-pi.vercel.app/">portfolio</a>.
 
-- ### 🌫️ [Explainable AI for Encrypted-Traffic Intrusion Detection](https://github.com/Huzaifa1102/xai-encrypted-ids)
-  A co-authored research project with Ahmed Raza studying the quality, consistency, and runtime cost of explainers such as SHAP and LIME in encrypted-traffic intrusion detection. Includes a selective explanation policy designed around real-time constraints.
-  <sub>Python · XGBoost · SHAP · LIME · network security</sub>
+### 🌫️ [Explainable AI for Encrypted-Traffic Intrusion Detection](https://github.com/Huzaifa1102/xai-encrypted-ids)
+A co-authored research project with Ahmed Raza studying the quality, consistency, and runtime cost of explainers such as SHAP and LIME in encrypted-traffic intrusion detection. Includes a selective explanation policy designed around real-time constraints.
+<sub>Python · XGBoost · SHAP · LIME · network security</sub>
 
-- ### 📒 [Hisaab AI](https://github.com/Huzaifa1102/hisaab-ai)
-  An AI-assisted bookkeeping prototype for Pakistani kiryana shops: turns photos of handwritten records, bills, and Urdu voice notes into reviewable ledger entries, keeping a person in control before anything is saved.
-  <sub>Python · Streamlit · Gemini · Whisper · SQLite</sub>
+### 📒 [Hisaab AI](https://github.com/Huzaifa1102/hisaab-ai)
+An AI-assisted bookkeeping prototype for Pakistani kiryana shops: turns photos of handwritten records, bills, and Urdu voice notes into reviewable ledger entries, keeping a person in control before anything is saved.
+<sub>Python · Streamlit · Gemini · Whisper · SQLite</sub>
 
-- ### 🏛️ [NovaCampus Alliance](https://github.com/Huzaifa1102/novacampus-alliance)
-  A team-built academic ERP prototype exploring multi-role campus workflows, distributed services, identity integration, tenant-aware data, and an AI campus assistant.
-  <sub>Angular · Node.js · FastAPI · PostgreSQL · Docker</sub>
+### 🏛️ [NovaCampus Alliance](https://github.com/Huzaifa1102/novacampus-alliance)
+A team-built academic ERP prototype exploring multi-role campus workflows, distributed services, identity integration, tenant-aware data, and an AI campus assistant.
+<sub>Angular · Node.js · FastAPI · PostgreSQL · Docker</sub>
 
 ## Experience & community
 
