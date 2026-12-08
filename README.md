@@ -3,8 +3,7 @@
     <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/neural-playground.svg" alt="Hi, I’m Huzaifa. Curious ideas, intelligent things. A glowing animated neural network in violet, blue, cyan, and lime." width="100%">
   </a>
 
-  <p><strong>Artificial Intelligence undergraduate · FAST-NUCES</strong><br>
-  Applied machine learning · Vision systems · End-to-end engineering</p>
+  <p>🎓 FAST-NUCES, Islamabad &nbsp;·&nbsp; 🇫🇷 AI &amp; Data Science exchange at CESI, Strasbourg</p>
 
   <p>
     <a href="https://huzaifa-portfolio-pi.vercel.app/">🌐 Portfolio</a> &nbsp;·&nbsp;
@@ -65,16 +64,6 @@ My interests move between **computer vision, physics-informed learning, language
 - **Campus France & Sundas Foundation** — guest speaker and volunteer educator.
 
 I’m happiest when technical work meets human context. Outside the model loop: physics, music, and the occasional microcontroller rabbit hole.
-
-## 📈 Building in public
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution trail" width="100%">
-  </picture>
-</div>
 
 <div align="center">
   <a href="https://huzaifa-portfolio-pi.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-8D7BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio"></a>
