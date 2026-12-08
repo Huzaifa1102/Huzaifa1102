@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://huzaifa-portfolio-pi.vercel.app/">
-    <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-banner.svg?v=profile-v3-20261208" alt="Huzaifa Mudassar — ideas into useful AI" width="100%">
+    <img src="https://raw.githubusercontent.com/Huzaifa1102/Huzaifa1102/main/profile-banner.svg?v=profile-v4-20261208" alt="Huzaifa Mudassar — ideas into useful AI" width="100%">
   </a>
 
   <p><strong>Artificial Intelligence undergraduate · FAST-NUCES</strong><br>
@@ -21,19 +21,19 @@ My work sits between applied machine learning and software engineering. I’m es
 
 ### A few markers
 
-**3.41 / 4.00** &nbsp; cumulative GPA  
-**A** &nbsp; AI & Data Science exchange, CESI Strasbourg  
-**1st place** &nbsp; team result at Créathon 2026  
-**3.70** &nbsp; Fall 2025 semester GPA · Dean’s Honor List
+**3.41 / 4.00** · Cumulative GPA at FAST-NUCES  
+**A** · AI & Data Science exchange at CESI Strasbourg  
+**1st place** · Team result at Créathon 2026  
+**3.70** · Fall 2025 semester GPA · Dean’s Honor List
 
 <p align="center"><sub>ISLAMABAD &nbsp;→&nbsp; STRASBOURG &nbsp;→&nbsp; ISLAMABAD</sub></p>
 
 ### Technical practice
 
-**Learning from data** &nbsp; Python · PyTorch · scikit-learn · XGBoost · explainable AI  
-**Seeing the world** &nbsp; OpenCV · computer vision · YOLO · TensorFlow Lite · ESP32  
-**Working with language** &nbsp; NLP · embeddings · Gemini · Whisper  
-**Building for use** &nbsp; FastAPI · Angular · Node.js · PostgreSQL · Git
+**Learning from data** · Python · PyTorch · scikit-learn · XGBoost · explainable AI  
+**Seeing the world** · OpenCV · computer vision · YOLO · TensorFlow Lite · ESP32  
+**Working with language** · NLP · embeddings · Gemini · Whisper  
+**Building for use** · FastAPI · Angular · Node.js · PostgreSQL · Git
 
 Currently exploring physics-informed learning, language-model applications, and embedded AI.
 
@@ -51,7 +51,7 @@ A small animated trace of the work, learning, and collaboration that happen here
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg?v=profile-v3" alt="Animated contribution trail in coral and teal" width="100%">
+    <img src="https://raw.githubusercontent.com/Huzaifa1102/huzaifa1102/output/github-contribution-grid-snake.svg?v=profile-v4" alt="Animated contribution trail in coral and teal" width="100%">
   </picture>
 </div>
 
